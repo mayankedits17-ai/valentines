@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine? 💕</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="stars"></div>
+    
+    <!-- Intro Screen -->
+    <div id="introScreen" class="intro-screen">
+        <div class="intro-content">
+            <div class="intro-hearts">
+                <span class="intro-heart">💗</span>
+                <span class="intro-heart">💕</span>
+                <span class="intro-heart">❤️</span>
+            </div>
+            <h1 class="intro-title">Hey Rimjhim!</h1>
+            <div class="typing-animation">
+                <p class="typing-text">I have something important to tell you...</p>
+            </div>
+            <div class="loading-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </div>
+    
+    <div class="container hidden">
+        <!-- Header with cute animation -->
+        <div class="header">
+            <h1 class="title">Hey Rimjhim! 👋</h1>
+            <div class="heart-rain">
+                <span class="heart">💗</span>
+                <span class="heart">💕</span>
+                <span class="heart">❤️</span>
+                <span class="heart">💖</span>
+                <span class="heart">💝</span>
+            </div>
+        </div>
+
+        <!-- Main message -->
+        <div class="message-section">
+            <p class="intro-text">So... I wanted to ask you something special 😊</p>
+            
+            <div class="quirky-box">
+                <div class="emoji-roller">
+                    <span class="emoji">😍</span>
+                    <span class="emoji">🥰</span>
+                    <span class="emoji">😘</span>
+                    <span class="emoji">😻</span>
+                </div>
+                <h2 class="big-question">Will you be my Valentine? 💘</h2>
+                <div class="emoji-roller reverse">
+                    <span class="emoji">😍</span>
+                    <span class="emoji">🥰</span>
+                    <span class="emoji">😘</span>
+                    <span class="emoji">😻</span>
+                </div>
+            </div>
+
+            <!-- Buttons -->
+            <div class="button-container">
+                <button id="yesBtn" class="btn btn-yes">Yes! 💕</button>
+                <button id="noBtn" class="btn btn-no">No</button>
+            </div>
+
+            <!-- Counter display -->
+            <div id="counter" class="counter"></div>
+        </div>
+
+        <!-- Fun facts section that appears initially -->
+        <div class="fun-facts">
+            <h3>Fun Facts About Us 💭</h3>
+            <ul class="facts-list">
+                <li>✨ You make me smile every single day</li>
+                <li>🌟 You're amazing in every way</li>
+                <li>💫 You deserve all the happiness</li>
+                <li>🎉 Valentine's Day is the perfect time to tell you this</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Success modal -->
+    <div id="successModal" class="modal hidden">
+        <div class="modal-content celebration">
+            <h2>YES!!! 🎉💕</h2>
+            <p>You've made me the happiest person ever! ✨</p>
+            <div class="confetti-container" id="confetti"></div>
+            <button class="btn btn-yes" onclick="location.reload()">Start Over 🔄</button>
+        </div>
+    </div>
+
+    <!-- Rejection response modal -->
+    <div id="rejectionModal" class="modal hidden">
+        <div class="modal-content">
+            <p id="rejectionMsg" class="rejection-msg"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
